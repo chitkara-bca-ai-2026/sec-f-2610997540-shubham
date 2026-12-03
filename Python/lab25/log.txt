@@ -1,0 +1,10 @@
+Lab Reflection:
+
+1. Approach:
+Used NumPy to turn the decimal readings entered by the user into a 1D array. Printed the array attributes and made a zero baseline with the same number of items. Added the offset and multiplied by the factor directly on the full array.
+
+2. Errors Faced:
+- No runtime errors have been recorded. Input loops handle invalid numbers and require at least one reading.
+
+3. Output:
+The program displays the original readings, ndim, shape, size, dtype, zero baseline, and both adjusted arrays. It has not been run in this workspace yet.

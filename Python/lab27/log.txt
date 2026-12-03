@@ -1,0 +1,10 @@
+Lab Reflection:
+
+1. Approach:
+Collected numerical values into a NumPy array and used NumPy functions for sum, mean, minimum, maximum, variance, and standard deviation. Used a condition on the standard deviation for the spread insight and boolean indexing to select values strictly above the mean.
+
+2. Errors Faced:
+- No runtime errors have been recorded. Input loops handle invalid numbers and require at least one value.
+
+3. Output:
+The report displays all requested summary and variation measures to two decimal places, the low/high variation message, and values above the mean with their count. It has not been run in this workspace yet.

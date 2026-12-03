@@ -1,0 +1,10 @@
+Lab Reflection:
+
+1. Approach:
+Created the 4x4 pixel grid from values 10 through 160 with NumPy. Used row and column indexing, column slicing, a copied 2x2 crop, reshape, transpose, and flatten. The crop is copied before brightness is added so the original grid stays unchanged. Brightness results are clipped to the valid 0-255 pixel range.
+
+2. Errors Faced:
+- No runtime errors have been recorded. Index input checks that values stay from 0 to 3.
+
+3. Output:
+The program prints the grid and its properties, selected pixels, selected column, cropped and brightened region, reshaped/transposed arrays, and flattened shape. It has not been run in this workspace yet.
