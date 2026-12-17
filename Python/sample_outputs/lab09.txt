@@ -1,0 +1,37 @@
+Sample input:
+4
+
+Captured program output:
+enter no. of rows 
+Enter the number of rows:
+Pattern 1: Star Triangle
+------------------------
+
+* 
+* * 
+* * * 
+* * * * 
+
+Pattern 2: Number Triangle
+--------------------------
+
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+
+Pattern 3: Inverted Star Triangle
+---------------------------------
+
+* * * * 
+* * * 
+* * 
+* 
+
+Pattern 4: Pyramid
+------------------
+
+      * 
+    * * * 
+  * * * * * 
+* * * * * * * 

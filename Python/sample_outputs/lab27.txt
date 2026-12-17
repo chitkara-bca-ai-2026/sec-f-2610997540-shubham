@@ -1,0 +1,29 @@
+Sample input:
+4
+10
+20
+30
+40
+
+Captured program output:
+======================================================
+               DATA ANALYSIS & VARIATION TOOL
+======================================================
+How many values do you want to analyze? Enter value 1: Enter value 2: Enter value 3: Enter value 4: 
+--- Dataset Summary ---
+Values Entered      : [10. 20. 30. 40.]
+Total Count         : 4
+Sum                 : 100.00
+Mean (Average)      : 25.00
+Minimum             : 10.00
+Maximum             : 40.00
+
+--- Spread & Variation Measures ---
+Variance (var)      : 125.00
+Std Deviation (std) : 11.18
+Spread Insight      : High variation (values are widely spread out).
+
+--- Values Above Mean ---
+Above-Mean Values   : [30. 40.]
+Count Above Mean    : 2
+======================================================

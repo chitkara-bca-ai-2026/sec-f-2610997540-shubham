@@ -1,0 +1,31 @@
+Sample input:
+Notebook
+25.5
+4
+
+Captured program output:
+Enter Product Name : Enter Price        : Enter Quantity     : 
+------------------------------------------
+          TYPE CASTING SUMMARY
+------------------------------------------
+
+Variable        Value          Python Type
+------------------------------------------
+product_name    Notebook          <class 'str'>
+price           25.5          <class 'float'>
+quantity        4             <class 'int'>
+total_price     102.0          <class 'float'>
+amount_str      102.0          <class 'str'>
+
+
+------------------------------------------
+              TAX INVOICE
+------------------------------------------
+
+Product Name    : Notebook
+Price per Unit  : Rs. 25.5
+Quantity        : 4
+------------------------------------------
+Invoice Total   : Rs. 102.0
+==========================================
+

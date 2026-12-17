@@ -1,0 +1,40 @@
+Sample input:
+1
+6
+
+Captured program output:
+
+===== UNIVERSITY LIBRARY =====
+1. View Books
+2. Add Book
+3. View Categories
+4. Add Wishlist
+5. Gap Analysis
+6. Exit
+Enter your choice (1-6): 
+--- Library Books ---
+Title: Python Programming
+Author: Guido van Rossum
+Year: 1991
+Category: Programming
+--------------------
+Title: Artificial Intelligence
+Author: Stuart Russell
+Year: 2020
+Category: AI
+--------------------
+Title: Data Structures
+Author: Mark Allen Weiss
+Year: 2013
+Category: Computer Science
+--------------------
+Total books: 3
+
+===== UNIVERSITY LIBRARY =====
+1. View Books
+2. Add Book
+3. View Categories
+4. Add Wishlist
+5. Gap Analysis
+6. Exit
+Enter your choice (1-6): Thank you. Goodbye!

@@ -1,0 +1,23 @@
+Sample input:
+1
+These are sample student notes.
+3
+
+Captured program output:
+========================================
+       STUDENT NOTES MANAGEMENT SYSTEM
+========================================
+
+Select an operation:
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+
+Enter choice (1-3): Enter notes to save: [SUCCESS] Notes successfully saved to 'notes.txt'.
+
+Select an operation:
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+
+Enter choice (1-3): Thank you for using the Notes Management System. Goodbye!

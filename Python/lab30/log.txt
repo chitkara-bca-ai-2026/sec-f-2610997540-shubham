@@ -1,0 +1,10 @@
+Lab 30 Reflection: Statistical Data Analysis
+
+1. Approach:
+Loaded campus_sales.csv with Pandas and displayed its records. Calculated mean, maximum, and minimum for Units_Sold and Revenue. Asked the user to choose one numeric column, repeated the prompt for invalid choices, displayed that column's summary, and used idxmax(), idxmin(), and loc[] to print the complete highest and lowest records.
+
+2. Errors Faced:
+The campus_sales.csv file was not present in the workspace, so it was added in this lab folder using the eight records shown in the assignment's sample output. No other known errors.
+
+3. Output:
+For Revenue, the mean is 43750.00, the maximum is 61000 (Apr, Delhi), and the minimum is 30000 (Jan, Pune). The script resolves the CSV relative to its own location.

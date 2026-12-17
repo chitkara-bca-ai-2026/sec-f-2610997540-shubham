@@ -1,0 +1,15 @@
+Sample input:
+Asha Sharma
+18
+92.5
+
+Captured program output:
+Enter Student Name: Enter Age: Enter Marks: 
+------------------------------------------
+Student Details:
+
+Name  : Asha Sharma
+Age   : 18
+Marks : 92.5
+------------------------------------------
+

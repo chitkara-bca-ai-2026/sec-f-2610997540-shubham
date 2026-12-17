@@ -1,0 +1,35 @@
+Sample input:
+1
+5
+
+Captured program output:
+========================================
+       INVENTORY CONTROL SYSTEM
+========================================
+
+Select an operation:
+1. View Inventory
+2. Add Item
+3. Remove Item
+4. Sort Inventory
+5. Exit
+
+Enter your choice (1-5): 
+--- Current Inventory ---
+1. Notebook
+2. Pen
+3. Eraser
+4. Ruler
+========================================
+       INVENTORY CONTROL SYSTEM
+========================================
+
+Select an operation:
+1. View Inventory
+2. Add Item
+3. Remove Item
+4. Sort Inventory
+5. Exit
+
+Enter your choice (1-5): 
+Thank you for using the Inventory Control System!

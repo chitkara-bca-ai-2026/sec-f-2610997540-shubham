@@ -1,0 +1,10 @@
+Lab 28 Reflection: Employee Record Management System
+
+1. Approach:
+Created a Pandas DataFrame from the five employee records. Printed the table, shape, column names, and first three rows; calculated salary mean, maximum, and minimum; added a Bonus column equal to 10% of salary; then filtered records by the department entered by the user (case-insensitive).
+
+2. Errors Faced:
+No known errors. An unrecognized department produces a clear no-matches message.
+
+3. Output:
+The program displays the employee table and requested DataFrame details and salary statistics, followed by the updated table and matching department records. Run with pandas installed.

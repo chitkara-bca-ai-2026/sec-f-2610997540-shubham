@@ -1,0 +1,10 @@
+Lab 29 Reflection: Sales Data Analysis
+
+1. Approach:
+Loaded the provided sales_data.csv with Pandas, displayed all records, the dataset shape, and the first five rows. Accepted a minimum amount and filtered with Amount >= min_amt, then accepted a city and combined the city and amount conditions with &. Displayed the matching row counts for both filters.
+
+2. Errors Faced:
+No known errors. The amount prompt reprompts when the input is not numeric; city matching ignores letter case.
+
+3. Output:
+The sample input minimum 1500 and city Delhi returns 5 records for the amount filter and 2 records for the combined filter. The script reads sales_data.csv from the workspace root, so it works when launched from any current directory.

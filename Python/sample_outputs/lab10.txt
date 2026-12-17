@@ -1,0 +1,23 @@
+Sample input:
+Python programming is fun
+1
+0
+6
+programming
+coding
+
+Captured program output:
+Enter a sentence: Enter position for indexing: Enter start index for slicing: Enter end index for slicing: Enter word to replace: Enter replacement word: 
+--- Processing Results ---
+
+Character at position 1 : 'y'
+Sliced string [0:6] : 'Python'
+Uppercase                    : PYTHON PROGRAMMING IS FUN
+Lowercase                    : python programming is fun
+After replace                : Python coding is fun
+Length of sentence           : 25
+
+==========================================
+Analysis Complete!
+==========================================
+

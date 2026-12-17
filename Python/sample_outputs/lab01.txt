@@ -1,0 +1,17 @@
+Sample input:
+12000
+500
+300
+200
+1000
+
+Captured program output:
+Enter tuition fee: Enter lab fee: Enter library fee: Enter exam fee: Enter discounted amount: Tuition Fee: 12000.0
+Lab Fee: 500.0
+Library Fee: 300.0
+Exam Fee: 200.0
+Total Fee: 13000.0
+Discount: 1000.0
+Fee after Discount: 12000.0
+Annual Fee: 24000.0
+Monthly Installment: 2000.0

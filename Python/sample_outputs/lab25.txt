@@ -1,0 +1,27 @@
+Sample input:
+3
+10
+20
+30
+2.5
+1.5
+
+Captured program output:
+==========================================================
+              SCIENTIFIC DATA PROCESSING TOOL
+==========================================================
+How many readings do you want to enter? Enter reading 1: Enter reading 2: Enter reading 3: 
+--- Array Details ---
+Original Readings       : [10. 20. 30.]
+Dimensions (ndim)       : 1
+Shape                   : (3,)
+Total Items (size)      : 3
+Data Type (dtype)       : float64
+Baseline (Zeros)        : [0. 0. 0.]
+
+--- Adjust Readings ---
+Enter adjustment value to add (e.g., 2.5): Enter multiplier value to scale (e.g., 1.5): 
+--- Adjusted Arrays ---
+After adding 2.5       : [12.5 22.5 32.5]
+After multiplying by 1.5: [15. 30. 45.]
+==========================================================
