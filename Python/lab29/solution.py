@@ -4,7 +4,7 @@ import pandas as pd
 
 
 def main():
-    data_path = Path(__file__).resolve().parent.parent / "sales_data.csv"
+    data_path = Path(__file__).resolve().parent / "sales_data.csv"
     df = pd.read_csv(data_path)
 
     print("=" * 78)
